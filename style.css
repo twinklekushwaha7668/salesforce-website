@@ -1,0 +1,1016 @@
+*{
+    margin:0%;
+    padding:0%;
+    box-sizing: border-box;
+    font-family: "Ubuntu", sans-serif;
+}
+html,body{
+   height:100%;
+   width:100%;
+   font-family:"Ubuntu", sans-serif;
+}
+#main{
+   height:100%;
+   width:100%;
+   
+}
+#header{
+   position: fixed;
+   background-color: white;
+   height:13%;
+   width:100%;
+   display: flex;
+   align-items: center;
+   justify-content: space-around;
+   z-index: 100;
+}
+.texts{
+    color: rgb(2, 2, 72);
+    
+}
+.texts:hover{
+   color: rgb(10, 187, 246);
+}
+#contactdetails{
+     color: rgb(2, 2, 72);
+    
+}
+.icons{
+  
+   padding: 10px;
+   border-radius: 50%;
+}
+.icons:hover{
+ background-color: lightblue;
+}
+#login{
+   
+   padding: 10px ;
+   border-radius: 10%;
+
+}
+#login:hover{
+   background-color: lightblue;
+}
+#try{
+   background-color: darkgreen;
+   padding: 10px 20px;
+   color: white;
+}
+#try:hover{
+   background-color: rgb(1, 48, 1);
+}
+#fakeheader{
+    height:13%;
+   width:100%;
+background-color: transparent;
+}
+#page1{
+     height:87%;
+   width:100%;
+   background-color:white;
+
+}
+#strip{
+   width: 100%;
+   height: 7%;
+   background-color: rgb(3, 3, 66);
+   color: white;
+   text-align: center;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+#strip h4 {
+    font-size: 1.1rem;
+    color: white;
+    font-weight: 500;
+    margin: 0;
+}
+
+#strip u{
+   font-weight: lighter;
+   margin-left: 15px;
+   color: white;
+}
+
+#content{
+   background: url('https://wp.sfdcdigital.com/en-in/wp-content/uploads/sites/21/2025/08/Frame-2-1-1.png?resize=2048,711') center center/cover no-repeat;
+    width: 100%;
+   height: 76%;
+   font-weight:lighter ;
+   align-items: center;
+   justify-content: center;
+   display: flex;
+}
+#box1,#box2{
+    width: 40%;
+   height: 90%;
+   border-radius:50px;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   
+   }
+
+/*#box2 img{
+     object-fit: cover;
+     height: 100%;
+     width: 100%;
+}*/
+#heading{
+
+    width: 100%;
+   height: 16%;
+   background-color:white;
+   display: flex;
+   text-align: center;
+   align-items: center;
+   justify-content: center;
+   color: rgb(7, 7, 59);
+}
+#heading h1{
+
+   font-weight: 900;
+   font-size:35px;
+   color: #05386B;
+
+}
+#box1 h1{
+   height: 100%;
+   font-weight:600;
+   color: #05386B;
+   font-size: 55px;
+   margin: 30px 20px;
+}
+#box1 p{
+    height: 100%;
+   font-size: 27px;
+    font-weight: 400;
+    margin:30px 20px;
+
+}
+#btns{
+   display: flex;
+   align-items:last baseline;
+   justify-content: left;
+   
+}
+.btns1{
+   display: flex;
+   width:23%;
+   padding: 10px 10px;
+   color: white;
+   background-color:rgb(3, 3, 171);
+   margin:10px 20px;
+   text-align: center;
+   border-radius: 8px;
+   margin-left:20px;
+justify-content: center;
+   align-items: center;
+   border: 1px solid rgb(3, 3, 171);
+}
+.btns1:hover{
+background-color:rgb(1, 1, 75);
+}
+.btns2{
+
+   padding: 10px 20px;
+   width: 23%;
+   color:rgb(3, 3, 67) ;
+   background-color:white;
+   margin: 10px 20px;
+  text-align: center;
+  border: 1px solid rgb(3, 3, 67);
+  border-radius: 8px;
+  margin-left:8px;
+
+}
+.btns2:hover{
+
+      background-color:lightblue;
+      color:black;
+      border-color: black;
+
+}
+#box2 {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    min-height: 320px;
+}
+#box2 iframe {
+    width: 90%;
+    height: 70%;
+    min-height: 200px;
+    border-radius: 12px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.15);
+    background: #000;
+    border: none;
+    z-index: 2;
+    position: relative;
+}
+
+#page2{
+    
+       background-image: url(https://wp.sfdcdigital.com/en-in/wp-content/uploads/sites/21/2023/03/pb-hp-products-bg.png?resize=2048,625);
+      background-position: center;
+      background-size: cover;
+     width:100%;
+     align-items: center;
+     justify-content: center;
+     position: relative;
+     padding-bottom: 40px;
+    object-fit: cover;
+   background-color:white;
+}
+
+    .card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    height:450px;/*480*/
+    width: 300px;
+    border: none;
+    border-radius:16px;/*12*/
+    text-align: center;
+   background-color: rgba(255,255,255,0.95); 
+   box-shadow: 0 8px 32px rgba(0,0,0,0.12), 0 1.5px 4px rgba(0,0,0,0.08);
+   transition: transform 0.2s, box-shadow 0.2s;
+
+} 
+.card img{
+
+   width: 100%;
+   height:160px;    /* or use 'auto' for natural height */
+   object-fit: cover;
+   /*display: block;*/
+   padding-top: 0%;
+   margin-top: 0%;
+   margin-bottom: 0%;
+   border-radius: 16px 16px 0 0;
+   background: #f4f4f4;
+   justify-items: auto;    /* Fallback background */
+}
+
+ .card img:hover{
+
+   transform: scale(1.05);
+   transition: transform 0.3s ease;
+    box-shadow: 0 2px 8px rgba(35, 33, 33, 0.07);
+
+}
+.card h2{
+   margin-top:5%;
+   min-height: 50px; /* Adjust as needed */
+    margin-bottom: 2%;
+    display: flex;
+    text-align: left;
+    align-items:left;
+    justify-content:left;
+    color: rgb(7, 7, 59);
+    margin: 12px 16px 18px 16px; /* top, right, bottom, left */
+    padding: 0;
+
+}
+.card h2:hover{
+    color:rgb(98, 199, 233);
+    cursor: pointer; /* Darker blue on hover */
+}
+.card p{
+    margin: 16px 20px 22px 20px; /* top, right, bottom, left */
+    padding: 0;
+    min-height: 60px; /* Adjust as needed */
+    margin-top: 5%;
+    display: flex;
+    text-align: left;
+    align-items:left;
+    justify-content: left;
+    overflow: hidden; /* Hide overflow if text is too long */
+    text-overflow: ellipsis;
+    font-size:20px;
+
+}
+.card h4 {
+    color: #051f34;
+    transition: color 0.2s;
+    cursor: pointer;
+    text-align: left;
+    width: 100%;
+    padding-left: 20px;
+    font-size: 15px;
+    margin-top: auto;
+    margin-bottom:50px;
+}
+.card h4:hover{
+    color:lightblue;
+    cursor: pointer; /* Darker blue on hover */
+}
+.card h4 u:hover{
+    text-decoration: none;
+}
+   
+
+#container{
+   
+   height:500%;
+   width: 100%;
+   margin: 40px 10px;
+   padding: 40px 10px;
+   margin-top:0%;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   gap: 32px;
+   min-height:70vh;
+
+}
+
+.btn1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    margin: 24px 0;
+    height:10% ;
+}
+
+.btn1 button {
+    padding: 16px 36px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color:rgb(9, 173, 227) ;
+    border-color:rgb(9, 173, 227) ;
+    background-color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 2px 8px rgba(8,186,246,0.08);
+    outline: none;
+}
+.btn1 button:hover,
+.btn1 button:focus {
+    background-color: rgb(183, 217, 228);
+    color:rgb(12, 12, 46);
+    border-color: rgb(12, 12, 46);
+    transform: translateY(-2px) scale(1.04);
+}
+
+#page3{
+     height:87%;
+   width:100%;
+   background-color:white;
+}
+
+
+ #head {
+      width: 100%;
+      height: 80%;
+      background-color: white;
+      text-align: center;
+      align-items: center;
+      justify-content: center;
+      color: rgb(7, 7, 59);
+      
+}
+   
+
+#head h1{
+   font-weight: 600;
+  color:rgb(24, 24, 60);
+   margin: 30px 20px;
+   font-size: 45px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+#head p {
+   font-weight: 300;
+    font-size: 20px;
+    margin: 50px 50px 10px 10px;
+    background-color: white;
+    color:#05386B;
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+.btn2{
+     display: inline-flex;
+    padding: 10px 20px;
+    margin: 10px 20px;
+    border-radius: 8px;
+    font-size: 20px;
+    font-weight: 200;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+    border: none;
+    outline: none;
+}
+.btn3{
+     display: inline-flex;
+    padding: 10px 20px;
+    margin: 10px 20px;
+    border-radius: 8px;
+    font-size: 20px;
+    font-weight: 200;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+    border: none;
+    outline: none;
+}
+
+.btn2 {
+    background: #0176d3;
+    color: #fff;
+}
+
+.btn2:hover,
+.btn2:focus {
+    background: #014f86;
+    color: #fff;
+    box-shadow: 0 4px 16px rgba(1,79,134,0.15);
+}
+
+.btn3 {
+    background: #fff;
+    color: #0176d3;
+    border: 2px solid #0176d3;
+}
+
+.btn3:hover,
+.btn3:focus {
+    background: #e6f0fa;
+    color: #014f86;
+    border-color: #014f86;
+    box-shadow: 0 4px 16px rgba(1,79,134,0.10);
+}
+
+#page4{
+     height:87%;
+   width:100%;
+   background-color:white;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   gap: 32px; /* Reduce this value to move cards closer to the top */
+   flex-wrap: wrap;
+   margin: 5px 90px 90px 10px;
+}
+
+   .cards {
+    align-items: center;
+    justify-content:center;
+    transition: transform 0.2s, box-shadow 0.2s;
+    height: 530px;
+    width: 400px;
+    border-radius: 16px;
+    padding: 27px 17px 24px 17px;
+    background-color: rgba(255,255,255,0.95);
+    box-shadow: 0 4px 24px  rgba(3, 2, 2, 0.08);
+      
+}
+
+.cards:hover {
+    transform: translateY(-6px) scale(1.03);
+    box-shadow: 0 12px 32px rgba(13, 8, 8, 0.14);
+}
+.cards img {
+    width: 30%;
+    height:30%;    /* or use 'auto' for natural height */
+    object-fit: contain;
+    align-items: center;
+    justify-items: center;
+    margin-left:35%;
+}
+.cards h6 {
+    color: #051f34;
+    font-size: 15px;
+    width: 55px;
+    margin: 10px 10px 10px 28px;
+    padding: 10px 10x;
+    font-weight: 400;
+    text-align: left;
+    align-items: center;
+    justify-content: center;
+    background-color:rgb(180, 214, 254);
+    border-radius: 20%;
+    border: 2px solid rgb(180, 214, 254);
+}
+.cards h2 {
+   margin:10px 10px 10px 28px; ;
+    padding-bottom: 3px;
+    font-size:25px;
+    color: #032e55;
+    font-weight: 600;
+    min-height: 48px;
+    text-align: left;
+    align-items: center;
+    justify-content: left;
+
+}
+
+.cards h2:hover {
+    color: #00bfff;
+    cursor: pointer;
+}
+
+.cards p {
+    font-size:18px;
+    font-weight: 200;
+    color: #333;
+    min-height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin:20px 10px 10px 30px;
+    padding-bottom: 5px;
+}
+
+.cards h4 {
+   color : #042e58;
+    transition: color 0.2s;
+    cursor: pointer;
+    text-align: left;
+    width: 100%;
+    padding-left: 25px;
+    padding-bottom:15px ;
+    font-size: 15px;
+    margin:90px 90px 10px 10px;
+}
+
+.cards h4:hover {
+    color: #00bfff;
+}
+.cards h4 u:hover{
+    text-decoration: none;
+}
+#page5{
+     height:70%;
+     width:100%;
+     background-color:white;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+.btn4{
+        display: inline-flex;
+        padding: 10px 35px;
+        margin: 10px 35px;
+        border-radius: 5px;
+        font-size: 20px;
+        font-weight: 200;
+        cursor: pointer;
+        transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+        background-color:white;
+        border:2px solid rgb(58, 127, 240) ;
+        color: rgb(58, 127, 240) ;
+}
+.btn4:hover{
+    background-color:rgb(201, 238, 251);
+    color:rgb(3, 3, 78);
+    border-color: rgb(3, 3, 78);
+}
+
+#page5 h1{
+    font-size: 40px;
+    font-weight: 700;
+    width: 50%;
+    color:black;
+    min-height: 50px;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    margin:90px 90px 90px 380px;
+    padding-bottom: 5px;
+}
+.btn5{
+       display: inline-flex;
+        padding: 10px 18px;
+        margin: 10px 18px 90px 30px;
+        border-radius: 5px;
+        font-size: 20px;
+        font-weight: 200;
+        cursor: pointer;
+        transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+        background-color:white;
+        color:rgb(58, 127, 240);
+        border:2px solid rgb(58, 127, 240) ;
+}
+.btn5:hover{
+    background-color:rgb(201, 238, 251);
+    color:rgb(3, 3, 78);
+    border-color: rgb(3, 3, 78);
+}
+#page6{
+     width: 100%;
+     height: 100%;
+     background-image: url("https://wp.sfdcdigital.com/en-in/wp-content/uploads/sites/21/2023/03/pb-hp-logos-bg-2.png?resize=2048,414");
+     background-size: 100%;
+     background-position: center;
+     background-repeat: no-repeat;
+     object-fit: cover;
+     display: flex;
+}
+#main1{
+  
+     width:30%;
+     height:30%;
+     align-items: center;
+     justify-content: center;
+    margin:  10px 100px 80px 90px; 
+    padding: 10px 100px 80px 90px;
+}
+.containers{
+    height: 150%;
+    width: 70%;
+    margin:5%;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-items: center;
+    
+}
+.crd{
+    height:70%;
+    align-items: center;
+    justify-items:center;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px  rgba(3, 2, 2, 0.08);
+    width: 90%;
+    margin-right: 18px;
+    background-color:white;
+}
+.crd img{
+    object-fit: cover;
+    width: 250px;
+    height:90px;
+    align-items: center;
+    justify-content: center;
+    margin:  10px 100px 15px 7px; 
+     padding: 10px 100px 15px 7px; 
+}
+.shiva{
+    height: 150%;
+    display: flex;
+   width:180px;
+   margin-left:380px;
+   margin-top:1%;
+}
+#page7{
+    height: 100%;
+    width: 100%;
+}
+#boxs{
+    display: flex;
+    transition: transform 0.2s, box-shadow 0.2s;
+    height: 500px;
+    width:80%;
+    border-radius: 16px;
+    margin: 0px 300px 24px 160px;
+    padding: 0px 300px 24px 160px;
+    background-color: rgba(255,255,255,0.95);
+    box-shadow: 0 4px 24px  rgba(3, 2, 2, 0.08);
+}
+.boxs1 h1{
+    font-size:35px;
+    font-weight: 800;
+    color:rgb(15, 15, 118);
+    width: 200%;
+    height: 30%;
+    align-items: left;
+    justify-content: left;
+    margin: 50px 50px 100px 0px ;
+    padding: 50px 50px 100px 0px ;
+}
+.nav-button{
+    display: flex;
+    height: 20%;
+    width: 200%;
+    margin-left: 0%;
+    margin-right: 100%;
+}
+.nav-button button{
+        align-items: center;
+        text-align: center;
+        margin: 15px 20px;
+        padding:15px 20px ;
+        border-radius: 5px;
+        font-size: 20px;
+        font-weight: 200;
+        cursor: pointer;
+        transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+        background-color:white;
+        color:rgb(58, 127, 240);
+        border:2px solid rgb(58, 127, 240) ;
+}
+.nav-button button:hover{
+    background-color:rgb(201, 238, 251);
+    color:rgb(3, 3, 78);
+    border-color: rgb(3, 3, 78);
+}
+#boxs img{
+    align-items: right;
+    text-align: right;
+    justify-content: right;
+    height: 100%;
+    margin-left:200px;
+}
+#page8{
+    height:70%;
+    width: 100%;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+#page8 h1{
+    font-size:50px;
+    font-weight:700;
+      color: #0c3e61;
+}
+#page8 p{
+    font-size:15px;
+    font-weight:600;
+    display: flex;
+    gap:240px;
+    margin-left: 8%;
+     color: #0c3e61;
+}
+#page8 p u:hover{
+    text-decoration: none;
+}
+#img{
+    display: flex;
+    margin: 70px 50px 50px 100px;
+   height: 65%;
+    width: 100%;
+    gap: 38px;
+}
+#page8 h2{
+    font-size:40px;
+    font-weight:700;
+    color: #0c3e61;
+    align-items: center;
+    text-align:center;
+    justify-content: center;
+    margin-top: 8%;
+}
+#page9{
+   height: 100%;
+    margin-top: 20%;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(245, 250, 252);
+
+}
+.twinkle{
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    height:30%;
+    width:100%;
+    
+}
+.crds{
+    height:100%;
+    width: 15%;
+    text-align: center;
+    align-items: center;
+    justify-items:center;
+    border-radius: 1px;
+    box-shadow: 0 4px 24px  rgba(3, 2, 2, 0.08);
+    margin:180px 95px 50px 95px;
+    background-color: white;
+}
+#crds1{
+  list-style-image: url("https://wp.sfdcdigital.com/en-in/wp-content/uploads/sites/21/2023/03/group-201168.png?resize=1024,683");
+}
+.crds h1{
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    margin-top: 70px;
+    margin-left: 10px ;
+    margin-right: 10px;
+    font-size: 40px;
+    font-weight: 700;
+}
+#nav{
+display: flex;
+}
+#nav h6{
+     margin-top: 130px;
+    font-size:20px;
+    font-weight:300;
+    display: flex;
+    gap:240px;
+    margin-left: 8%;
+     color: #0c3e61;
+}
+#page9 img{
+    height: 50%;
+    width: 100%;
+}
+#page10{
+    height: 100%;
+    width: 100%;
+}
+.crdss{
+    background-image:url("https://wp.sfdcdigital.com/en-in/wp-content/uploads/sites/21/2023/03/pb-hp-logos-bg-2.png?resize=2048,414");
+    transition: transform 0.2s, box-shadow 0.2s;
+    height: 500px;
+    width:80%;
+    border-radius: 16px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    margin: 80px 100px 24px 160px;
+    padding: 80px 100px 24px 160px;
+    background-color:rgb(241, 249, 252);
+    box-shadow: 0 4px 24px  rgba(3, 2, 2, 0.08);
+    text-align: center;
+}
+.crdss h1{
+      text-align: center;
+    justify-content: center;
+    display: flex;
+    margin-left: 80px ;
+    margin-right:80px;
+    margin-top:1px;
+    font-size: 50px;
+    font-weight: 600;
+     color: #0c3e61;
+    
+}
+.crdss p{
+       font-size:20px;
+    font-weight:400;
+    display: flex;
+    gap:240px;
+     margin-right:80px;
+    margin-left:80px;
+    color: #000;
+    margin-top: 30px;
+
+}
+#btnn{
+    display: flex;
+    margin-top: 40px;
+    margin-left: 300px;
+    color: #0c3e61;
+
+}
+#btnn u{
+   margin-top:40px ;
+    font-weight: 600;
+    margin-left: 10px;
+}
+#btnn u:hover{
+    text-decoration: none;
+    color:rgb(7, 49, 203) ;
+    }
+    
+#btnn button {
+   display: flex;
+   width:28%;
+   padding: 20px 15px;
+   color: white;
+   background-color:rgb(3, 3, 171);
+   margin:20px 15px;
+   text-align: center;
+   border-radius: 4px;
+   font-size: 18px;
+   justify-content: center;
+   align-items: center;
+   border: 1px solid rgb(26, 26, 209);
+}
+#btnn button:hover{
+background-color:rgb(1, 1, 75);
+}
+#page11{
+height: 100%;
+width: 100%;
+
+}
+#main3{
+    display:flex ;
+    height: 85%;
+    width: 100%;
+}
+.column {
+  
+  
+}
+ #clm1{
+   width:30%;
+   
+}
+#clm1 img{
+    height:15%;
+    width: 30%;
+    object-fit: cover;
+    margin: 130px 80px 25px 80px ;
+
+}
+#clm1 #logo{
+  display: flex;
+  margin-left: 83px;
+    font-size: 30px;
+    font-weight: 400;
+    gap: 18px;
+    color: rgb(68, 63, 63);
+}
+#clm1 p{
+    margin-left: 85px;
+      font-size: 15px;
+    font-weight: 600;
+    margin-top:25px ;
+}
+
+#clm2 {
+   
+   width:30%;
+}
+#clm2 h1{
+margin-top:130px;
+margin-left: 50px;
+font-size:18px;
+
+}
+
+#clm2 h6{
+      margin-top:20px;
+     margin-left: 50px;
+     font-size:12px;
+     color: rgb(92, 137, 226);
+}
+ #clm3{
+   width:30%;
+
+}
+#clm3 h1{
+margin-top:130px;
+margin-left: 50px;
+font-size:18px;
+}
+#clm3 h6{
+      margin-top:18px;
+     margin-left: 50px;
+     font-size:12px;
+      color: rgb(92, 137, 226);
+
+}
+ #clm4{
+   width:30%;
+
+}
+#clm4 h1{
+margin-top:130px;
+margin-left: 50px;
+font-size:18px;
+}
+#clm4 h6{
+      margin-top:18px;
+     margin-left: 50px;
+     font-size:12px;
+      color: rgb(92, 137, 226);
+}
+#strips{
+   height: 16%;
+   width: 100%;
+   background-color: rgb(2, 2, 73);
+   display: flex;
+
+}
+.world{
+
+    color:white;
+    font-size: 20px;
+    text-align: center;
+    align-items: center;
+    justify-items: center;
+    margin: 20px 30px 30px 160px;
+}
+.nav-text p {
+    color:white;
+    font-size: 13px;
+    display: flex;
+    margin-left:30px;
+    margin-top: 20px;
+    gap: 32px;
+}
+.nav-text p :hover{
+    color:rgb(62, 158, 222);
+
+}
